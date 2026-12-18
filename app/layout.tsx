@@ -2,6 +2,8 @@ import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import { Footer } from "@/components/Footer";
+import { MobileBar } from "@/components/MobileBar";
+import { ScrollTools } from "@/components/ScrollTools";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import { SITE_URL } from "@/lib/site";
 
@@ -47,6 +49,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main">{children}</main>
         <Footer />
         <WhatsAppFloat />
+        <MobileBar />
+        <ScrollTools />
       </body>
     </html>
   );

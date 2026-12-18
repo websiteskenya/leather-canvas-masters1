@@ -603,4 +603,4 @@ button.btn-line.is-on{background:var(--gold);color:var(--ink)}
 }
 
 /* ---------- maker's stamp on the home hero ---------- */
-.hero.hero-cut::before{content:"";position:absolute;inset:0;background:url(/patterns/stamp.svg) 0 0/220px 220px;opacity:.16;pointer-events:none}
+.hero.hero-cut::before{content:"";position:absolute;inset:0;background:url(/patterns/stamp.svg) 0 0/220px 220px;opacity:.1;pointer-events:none}

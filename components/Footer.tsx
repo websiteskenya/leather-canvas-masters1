@@ -1,6 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
+import { HOURS_TEXT } from "@/lib/hours";
 import { PHONES } from "@/lib/wa";
+import { OpenStatus } from "./OpenStatus";
 
 export function Footer() {
   return (
@@ -27,6 +29,7 @@ export function Footer() {
             <li><Link href="/gallery">Gallery</Link></li>
             <li><Link href="/safari">Safari &amp; Camps</Link></li>
             <li><Link href="/order">Build Your Order</Link></li>
+            <li><Link href="/quote-list">My Quote List</Link></li>
             <li><Link href="/how-to-order">How to Order</Link></li>
             <li><Link href="/#materials">Materials &amp; Colours</Link></li>
             <li><Link href="/care">Care Guide</Link></li>
@@ -40,6 +43,8 @@ export function Footer() {
         <div>
           <h4>VISIT US</h4>
           <p>Santak Estate, Off Ngong Road<br />P.O. Box 45627-00100<br />Nairobi, Kenya</p>
+          <p>{HOURS_TEXT}</p>
+          <OpenStatus />
         </div>
         <div>
           <h4>CALL OR WHATSAPP</h4>
@@ -47,6 +52,7 @@ export function Footer() {
             {PHONES.map((p) => (
               <li key={p.tel}><a href={`tel:${p.tel}`}>{p.display}</a></li>
             ))}
+            <li><a href="/contact.vcf">Save our contact</a></li>
           </ul>
         </div>
       </div>

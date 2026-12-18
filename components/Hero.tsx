@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Header } from "./Header";
+import { OpenStatus } from "./OpenStatus";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 import { hello, waLink } from "@/lib/wa";
 import { photoByFile } from "@/lib/catalog";
@@ -25,6 +26,7 @@ export function Hero() {
             </a>
             <a className="btn btn-line btn-lg" href="#products">Explore Products</a>
           </div>
+          <OpenStatus />
         </div>
         <div className="hero-media">
           <Image src={`/photos/${p.file}.jpg`} width={p.w} height={p.h} alt={p.alt} priority sizes="(max-width: 900px) 100vw, 50vw" />

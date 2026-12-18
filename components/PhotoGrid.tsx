@@ -2,8 +2,9 @@
 
 import Image from "next/image";
 import { useEffect, useRef, useState, type TouchEvent } from "react";
-import type { Photo } from "@/lib/catalog";
+import { categories, type Photo } from "@/lib/catalog";
 import { hello, waLink } from "@/lib/wa";
+import { AddToList } from "./AddToList";
 
 /** Masonry photo grid with a previous/next lightbox. */
 export function PhotoGrid({ photos }: { photos: Photo[] }) {
@@ -71,6 +72,14 @@ export function PhotoGrid({ photos }: { photos: Photo[] }) {
           </figure>
           <button type="button" className="lb-nav lb-next" aria-label="Next photo" onClick={() => step(1)}>&#8250;</button>
         </div>
+        <div className="lb-actions">
+        {current && (
+          <AddToList
+            key={current.file}
+            className="btn btn-line btn-sm"
+            item={{ id: `photo:${current.file}`, name: categories.find((c) => c.id === current.cat)!.name, detail: current.alt, image: `/photos/${current.file}.jpg`, photo: true }}
+          />
+        )}
         <a
           className="btn btn-tan btn-sm"
           href={waLink(hello(`I saw this on your website and would like a quote: ${current?.alt ?? ""}`))}
@@ -79,6 +88,7 @@ export function PhotoGrid({ photos }: { photos: Photo[] }) {
         >
           Ask about this on WhatsApp
         </a>
+        </div>
       </dialog>
     </>
   );

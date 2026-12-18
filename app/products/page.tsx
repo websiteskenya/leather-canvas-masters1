@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Materials } from "@/components/Materials";
 import { PageHero } from "@/components/PageHero";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
+import { AddToList } from "@/components/AddToList";
 import { categories, countIn, photoByFile } from "@/lib/catalog";
 import { hello, waLink } from "@/lib/wa";
 
@@ -47,6 +48,7 @@ export default function ProductsPage() {
                       <Link className="card-link" href={`/products/${c.id}`}>See the range<span> →</span></Link>
                       <a className="card-quote" href={waLink(hello(`I would like a quote for ${c.name}.`))} target="_blank" rel="noopener">Get a quote</a>
                     </div>
+                    <AddToList item={{ id: `cat:${c.id}`, name: c.name, image: `/photos/${cover.file}.jpg` }} />
                   </div>
                 </article>
               );

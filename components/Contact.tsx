@@ -1,6 +1,8 @@
 import { PHONES, hello, waLink } from "@/lib/wa";
 import Link from "next/link";
+import { HOURS_TEXT } from "@/lib/hours";
 import { MAPS_DIRECTIONS, MAPS_VIEW } from "@/lib/site";
+import { OpenStatus } from "./OpenStatus";
 import { QuoteForm } from "./QuoteForm";
 
 export function Contact({ page = false }: { page?: boolean }) {
@@ -41,6 +43,12 @@ export function Contact({ page = false }: { page?: boolean }) {
                   </li>
                 ))}
               </ul>
+              <a className="text-link" href="/contact.vcf">Save our contact to your phone →</a>
+            </div>
+            <div className="info-block">
+              <h3>Opening hours</h3>
+              <OpenStatus />
+              <p className="hours-text">{HOURS_TEXT}</p>
             </div>
             {/* EMAIL: add an <div className="info-block"> with a mailto: link here once the email address is confirmed. */}
             <QuoteForm />

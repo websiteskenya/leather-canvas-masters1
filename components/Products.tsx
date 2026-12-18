@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { AddToList } from "@/components/AddToList";
 import { categories, countIn, photoByFile } from "@/lib/catalog";
 import { hello, waLink } from "@/lib/wa";
 import Link from "next/link";
@@ -42,6 +43,7 @@ export function Products() {
                       Get a quote
                     </a>
                   </div>
+                  <AddToList item={{ id: `cat:${c.id}`, name: c.name, image: `/photos/${cover.file}.jpg` }} />
                 </div>
               </article>
             );

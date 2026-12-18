@@ -15,6 +15,7 @@ const NAMES: Record<string, string> = {
   "/care": "Care Guide",
   "/faq": "Delivery & FAQ",
   "/reviews": "Reviews",
+  "/quote-list": "Quote List",
   "/privacy": "Privacy",
   ...Object.fromEntries(categories.map((c) => [`/products/${c.id}`, c.name])),
 };

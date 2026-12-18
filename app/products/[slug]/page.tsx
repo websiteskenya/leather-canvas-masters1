@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AddToList } from "@/components/AddToList";
 import { PageHero } from "@/components/PageHero";
 import { PhotoGrid } from "@/components/PhotoGrid";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
@@ -47,6 +48,7 @@ export default async function CategoryPageRoute({ params }: Props) {
           <WhatsAppIcon className="ico" />
           Get a quote on WhatsApp
         </a>
+        <AddToList className="btn btn-line btn-lg" item={{ id: `cat:${cat.id}`, name: cat.name, image: `/photos/${cat.cover}.jpg` }} />
         <Link className="btn btn-line btn-lg" href="/how-to-order">How to order</Link>
       </PageHero>
 

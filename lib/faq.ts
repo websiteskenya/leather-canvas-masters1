@@ -28,7 +28,7 @@ export const faqGroups: FaqGroup[] = [
     title: "Workshop and care",
     items: [
       { q: "Where is your workshop?", a: "Santak Estate, off Ngong Road, Nairobi.", link: { href: "/contact", label: "Map and directions" } },
-      { q: "Can I visit?", a: "Yes. Call or message first so we know to expect you." },
+      { q: "Can I visit?", a: "Yes. We are open Monday to Saturday, 8 am to 5 pm, and closed on Sunday. Call or message first so we know to expect you." },
       { q: "How do I look after my order?", a: "It depends on the material. Our care guide covers canvas, leather, cowhide, tents, seat covers and wooden chairs.", link: { href: "/care", label: "Care guide" } },
     ],
   },

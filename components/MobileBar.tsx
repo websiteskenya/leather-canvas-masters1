@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { hello, PHONES, waLink } from "@/lib/wa";
+import { PHONES } from "@/lib/wa";
+import { ChooserLink } from "./ContactChooser";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 
 /** Call, WhatsApp and Order, fixed to the bottom of phone screens. */
@@ -12,10 +13,10 @@ export function MobileBar() {
         </svg>
         Call
       </a>
-      <a className="mb-wa" href={waLink(hello("I would like a quote please."))} target="_blank" rel="noopener">
+      <ChooserLink className="mb-wa">
         <WhatsAppIcon className="ico" />
         WhatsApp
-      </a>
+      </ChooserLink>
       <Link href="/order">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <path d="M5 8h14l-1 12H6L5 8zm4 0V6a3 3 0 0 1 6 0v2" />

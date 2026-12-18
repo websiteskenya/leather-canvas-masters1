@@ -14,13 +14,13 @@ export default function PrivacyPage() {
       <PageHero
         eyebrow="PRIVACY"
         title="Privacy"
-        intro="This website is a catalog. It does not take payments, create accounts or store what you type."
+        intro="This website is a catalog. It does not take payments or create accounts."
       />
       <section className="page-sec">
         <div className="wrap prose">
           <h2>What this website collects</h2>
           <p>
-            Nothing is stored by this website. There are no accounts and no online payments. We have not added advertising or analytics tools.
+            We do not collect or store your information on our servers through this website. There are no accounts and no online payments. We have not added advertising or analytics tools. If you use the quote list, it is saved in your own browser so it is still there when you come back. You can remove items or clear it at any time.
           </p>
 
           <h2>The quote forms</h2>

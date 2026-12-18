@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { buildProducts } from "@/lib/builder";
 import { hello, waLink } from "@/lib/wa";
+import { AddToList } from "./AddToList";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 
 const OTHER = "Another colour (I will describe it)";
@@ -82,6 +83,15 @@ export function OrderBuilder() {
               <WhatsAppIcon className="ico" />
               Send on WhatsApp
             </a>
+            <AddToList
+              className="btn btn-line"
+              item={{
+                id: `build:${product.id}:${colour}:${details.trim()}`,
+                name: product.name,
+                detail: [colour || UNSURE, details.trim()].filter(Boolean).join("; "),
+                qty: Math.max(1, Math.floor(Number(qty)) || 1),
+              }}
+            />
             <p>Opens WhatsApp with this message ready. Nothing is sent until you press send there.</p>
           </>
         ) : (

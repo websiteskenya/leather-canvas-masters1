@@ -7,6 +7,7 @@ import { Gallery } from "@/components/Gallery";
 import { About, Why, Steps } from "@/components/Sections";
 import { Contact } from "@/components/Contact";
 import { Materials } from "@/components/Materials";
+import { Reviews } from "@/components/Reviews";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -38,6 +39,7 @@ export default function Home() {
         <Gallery />
         <About />
         <Why />
+        <Reviews />
         <Steps />
         <Contact />
     </>

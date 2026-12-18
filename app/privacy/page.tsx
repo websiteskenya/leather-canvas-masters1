@@ -25,7 +25,7 @@ export default function PrivacyPage() {
 
           <h2>The quote forms</h2>
           <p>
-            The quote forms and the order builder put together a message on your own device and open WhatsApp with it ready to send. We only receive what you choose to send us in WhatsApp. WhatsApp&apos;s own terms and privacy policy apply to that conversation.
+            The quote forms, the order builder and the review form put together a message on your own device and open WhatsApp with it ready to send. We only receive what you choose to send us in WhatsApp. A review is published only if you allow it. WhatsApp&apos;s own terms and privacy policy apply to that conversation.
           </p>
 
           <h2>When you contact us</h2>

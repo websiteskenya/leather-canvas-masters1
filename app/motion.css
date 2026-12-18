@@ -11,6 +11,7 @@
 .hero-cut .cut-body>.cut-facts{animation-delay:.6s}
 .hero-cut .cut-body>:nth-child(n+5){animation-delay:.7s}
 .hero-cut .nav:not(.is-stuck){animation:fade .8s ease .2s backwards}
+.cut-photo{overflow:hidden} /* the zoomed photo must not widen the page */
 .cut-photo img{animation:settle 1.8s cubic-bezier(.2,.7,.2,1) backwards}
 @keyframes settle{from{opacity:.35;transform:scale(1.12)}to{opacity:1;transform:none}}
 .cut-edge{animation:slice-down .9s cubic-bezier(.6,0,.2,1) .15s backwards}

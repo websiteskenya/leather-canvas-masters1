@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { Materials } from "@/components/Materials";
 import { PageHero } from "@/components/PageHero";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { categories, countIn, photoByFile } from "@/lib/catalog";
@@ -61,6 +62,7 @@ export default function ProductsPage() {
           </div>
         </div>
       </section>
+      <Materials />
     </>
   );
 }

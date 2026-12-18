@@ -388,3 +388,58 @@ h3{font-weight:600}
   .safari-cards{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:560px){.safari-cards{grid-template-columns:1fr}}
+
+/* ---------- materials ---------- */
+.materials{padding:clamp(48px,6vw,72px) 0 0}
+.swatches{display:grid;grid-template-columns:repeat(6,1fr);gap:22px 18px}
+.swatch{display:block}
+.swatch img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px;margin-bottom:10px;transition:transform .25s}
+.swatch:hover img{transform:translateY(-4px)}
+.swatch b{display:block;font-size:15px;line-height:1.3}
+.swatch span{display:block;font-size:13px;color:var(--muted);line-height:1.4;margin-top:2px}
+.swatch-note{margin-top:22px;font-size:13px;color:var(--muted)}
+.page-sec-sand+.materials{padding-bottom:clamp(48px,6vw,72px)}
+
+/* ---------- order builder ---------- */
+.builder{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.builder-steps{display:flex;flex-direction:column;gap:20px;min-width:0}
+.builder fieldset{border:0;margin:0;min-width:0;background:var(--cream);border-radius:20px;padding:22px}
+.builder legend{float:left;width:100%;display:flex;gap:12px;align-items:center;font-family:var(--serif);font-size:21px;font-weight:600;margin-bottom:16px}
+.builder legend+*{clear:both}
+.builder legend span{width:32px;height:32px;border-radius:50%;background:var(--brown);color:#fff;display:grid;place-items:center;font-size:16px;flex:none}
+.choices{display:flex;flex-wrap:wrap;gap:10px}
+.choice{display:inline-flex;align-items:center;border:1.5px solid var(--tan);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:500;cursor:pointer;position:relative}
+.choice input{position:absolute;opacity:0;width:1px;height:1px}
+.choice.is-on{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.choice:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.builder-wait{font-size:14px;color:var(--muted)}
+.builder-fields>label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px}
+.builder-fields input,.builder-fields textarea{width:100%;padding:12px 14px;border:1.5px solid #CDB898;border-radius:12px;background:#fff;font-size:15px}
+.builder-summary{position:sticky;top:16px;background:var(--ink);color:var(--cream);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.builder-summary h3{font-family:var(--serif);font-size:22px}
+.builder-summary pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font-family:var(--sans);font-size:14px;line-height:1.7;background:#3A2A1D;border-radius:14px;padding:16px}
+.builder-summary p{font-size:13px;color:var(--soft);line-height:1.5}
+
+/* ---------- fleet and camp forms, care guide ---------- */
+.safari-forms{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px);align-items:start}
+.safari-forms>div{min-width:0;scroll-margin-top:16px}
+.checks{border:0;padding:0;margin:8px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.checks legend{font-size:13px;font-weight:600;margin-bottom:8px;padding:0}
+.quote-form .checks label,.quote-form .qty-list label{display:flex;align-items:center;gap:8px;margin:0;font-weight:500;font-size:14px}
+.quote-form .checks input{width:18px;height:18px;flex:none;accent-color:var(--brown)}
+.qty-list{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin-top:10px}
+.quote-form .qty-list label{justify-content:space-between}
+.quote-form .qty-list input{width:72px;flex:none;padding:8px 10px}
+.quote-form .form-error{color:#B3261E;font-weight:600;margin:8px 0 0}
+.care-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+
+@media (max-width:980px){
+  .swatches{grid-template-columns:repeat(4,1fr)}
+  .builder,.safari-forms{grid-template-columns:1fr}
+  .builder-summary{position:static}
+  .care-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:560px){
+  .swatches{grid-template-columns:repeat(2,1fr)}
+  .care-grid,.checks,.qty-list{grid-template-columns:1fr}
+}

@@ -26,7 +26,10 @@ export function Footer() {
             <li><Link href="/products">All Products</Link></li>
             <li><Link href="/gallery">Gallery</Link></li>
             <li><Link href="/safari">Safari &amp; Camps</Link></li>
+            <li><Link href="/order">Build Your Order</Link></li>
             <li><Link href="/how-to-order">How to Order</Link></li>
+            <li><Link href="/#materials">Materials &amp; Colours</Link></li>
+            <li><Link href="/care">Care Guide</Link></li>
             <li><Link href="/about">About Us</Link></li>
             <li><Link href="/contact">Contact</Link></li>
             <li><Link href="/privacy">Privacy</Link></li>

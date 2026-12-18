@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { CampForm } from "@/components/CampForm";
+import { FleetForm } from "@/components/FleetForm";
 import { PageHero } from "@/components/PageHero";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { photoByFile } from "@/lib/catalog";
@@ -50,6 +52,8 @@ export default function SafariPage() {
           <WhatsAppIcon className="ico" />
           Get a quote on WhatsApp
         </a>
+        <a className="btn btn-line btn-lg" href="#fleet">Fleet quote</a>
+        <a className="btn btn-line btn-lg" href="#camp">Outfit a camp</a>
       </PageHero>
 
       {groups.map((g, gi) => (
@@ -72,6 +76,21 @@ export default function SafariPage() {
           </div>
         </section>
       ))}
+
+      <section className="page-sec page-sec-sand">
+        <div className="wrap safari-forms">
+          <div id="fleet">
+            <span className="eyebrow">SAFARI OPERATORS</span>
+            <h2>Fleet quotes</h2>
+            <FleetForm />
+          </div>
+          <div id="camp">
+            <span className="eyebrow">CAMPS &amp; LODGES</span>
+            <h2>Outfit a camp</h2>
+            <CampForm />
+          </div>
+        </div>
+      </section>
 
       <section className="page-sec">
         <div className="wrap tips-wrap">

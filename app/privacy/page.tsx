@@ -23,9 +23,9 @@ export default function PrivacyPage() {
             Nothing is stored by this website. There are no accounts and no online payments. We have not added advertising or analytics tools.
           </p>
 
-          <h2>The quote form</h2>
+          <h2>The quote forms</h2>
           <p>
-            The quick quote form on the Contact page builds a message on your own device and opens WhatsApp with it ready to send. We only receive what you choose to send us in WhatsApp. WhatsApp&apos;s own terms and privacy policy apply to that conversation.
+            The quote forms and the order builder put together a message on your own device and open WhatsApp with it ready to send. We only receive what you choose to send us in WhatsApp. WhatsApp&apos;s own terms and privacy policy apply to that conversation.
           </p>
 
           <h2>When you contact us</h2>

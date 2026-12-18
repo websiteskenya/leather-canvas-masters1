@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { guides, photoTips } from "@/lib/guides";
@@ -32,6 +33,7 @@ export default function HowToOrderPage() {
           <WhatsAppIcon className="ico" />
           Message us on WhatsApp
         </a>
+        <Link className="btn btn-line btn-lg" href="/order">Build your order</Link>
       </PageHero>
 
       <section className="page-sec">

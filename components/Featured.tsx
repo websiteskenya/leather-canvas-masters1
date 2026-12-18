@@ -5,7 +5,7 @@ import { useState } from "react";
 import { photoByFile } from "@/lib/catalog";
 import { hello, waLink } from "@/lib/wa";
 
-const FILES = ["bag-canvas-tan", "bag-canvas-satchel", "bag-canvas-grey", "bag-canvas-pair"];
+const FILES = ["bag-canvas-tan-2", "bag-canvas-satchel", "bag-canvas-grey", "bag-canvas-pair"];
 const LABELS = ["beige and tan duffel", "cream canvas bag with buckles", "grey and tan travel bag", "olive and beige duffels"];
 
 export function Featured() {

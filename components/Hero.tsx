@@ -5,7 +5,7 @@ import { hello, waLink } from "@/lib/wa";
 import { photoByFile } from "@/lib/catalog";
 
 export function Hero() {
-  const p = photoByFile("bag-canvas-tan");
+  const p = photoByFile("bag-canvas-tan-2");
   return (
     <section id="top" className="hero">
       <Header />

@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: "Leather & Canvas Masters, Nairobi",
     description: "Handmade leather and canvas goods since 2015. Chairs, seat covers, bags, tents and camping gear. Quote on WhatsApp.",
     type: "website",
-    images: [{ url: "/photos/bag-canvas-tan.jpg", width: 1050, height: 1400 }],
+    images: [{ url: "/photos/bag-canvas-tan-2.jpg", width: 1050, height: 1400 }],
   },
 };
 

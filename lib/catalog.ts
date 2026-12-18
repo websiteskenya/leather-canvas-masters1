@@ -37,7 +37,7 @@ export const categories: Category[] = [
     "id": "canvas-bags",
     "name": "Canvas Travel Bags",
     "blurb": "Roomy canvas duffels and satchels with leather straps and trim.",
-    "cover": "bag-canvas-tan"
+    "cover": "bag-canvas-tan-2"
   },
   {
     "id": "leather-bags",
@@ -60,7 +60,7 @@ export const categories: Category[] = [
 ];
 
 export const photos: Photo[] = [
-  {"file":"bag-canvas-tan","cat":"canvas-bags","alt":"Beige canvas travel duffel with tan leather straps and a front pocket, resting on a director's chair","w":1050,"h":1400},
+  {"file":"bag-canvas-tan-2","cat":"canvas-bags","alt":"Beige canvas travel duffel with tan leather straps and a front pocket, resting on a director's chair","w":1050,"h":1400},
   {"file":"seatcovers-maasai","cat":"seat-covers","alt":"Safari van seats covered in red Maasai check with grey trim","w":712,"h":686},
   {"file":"tent-camp-lawn","cat":"tents","alt":"Beige safari tent on timber poles pitched on a lawn","w":720,"h":540},
   {"file":"tote-cowhide-wallet","cat":"totes","alt":"Brown and white cowhide tote with tan leather handles and a matching grey cowhide wallet","w":1280,"h":1280},

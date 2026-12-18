@@ -231,13 +231,6 @@ h3{font-weight:600}
 .wa-float:hover span,.wa-float:focus-visible span{max-width:180px;padding-right:6px}
 @media (min-width:900px){.wa-float span{max-width:180px;padding-right:8px}}
 
-/* ---------- scroll reveal (CSS only; shows normally where unsupported) ---------- */
-@supports (animation-timeline: view()) {
-  .card,.tile,.trust-item,.steps li,.featured,.about-copy,.about-media,.tents-copy,.tents-media img,.also{
-    animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 35%}
-  @keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
-}
-
 /* ---------- responsive ---------- */
 @media (max-width:980px){
   .cards{grid-template-columns:repeat(2,1fr)}

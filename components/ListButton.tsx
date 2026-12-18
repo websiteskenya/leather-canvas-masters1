@@ -11,7 +11,7 @@ export function ListButton() {
   if (!count || path === "/quote-list") return null;
   return (
     <Link href="/quote-list" className="list-float">
-      My quote list <span>{count}</span>
+      My quote list <span key={count}>{count}</span>
     </Link>
   );
 }

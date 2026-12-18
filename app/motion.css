@@ -1,0 +1,96 @@
+/* Animations. All of them are switched off by the reduced-motion rule in globals.css. */
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+/* ---------- 1. opening entrance ---------- */
+.hero-cut .cut-body>*,.hero-cut h1 span{animation:rise .7s cubic-bezier(.2,.7,.2,1) backwards}
+.hero-cut .cut-body>h1{animation-delay:.1s}
+.hero-cut h1 span{animation-delay:.25s}
+.hero-cut .cut-body>.lead{animation-delay:.4s}
+.hero-cut .cut-body>.actions{animation-delay:.5s}
+.hero-cut .cut-body>.cut-facts{animation-delay:.6s}
+.hero-cut .cut-body>:nth-child(n+5){animation-delay:.7s}
+.hero-cut .nav:not(.is-stuck){animation:fade .8s ease .2s backwards}
+.cut-photo img{animation:settle 1.8s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes settle{from{opacity:.35;transform:scale(1.12)}to{opacity:1;transform:none}}
+.cut-edge{animation:slice-down .9s cubic-bezier(.6,0,.2,1) .15s backwards}
+@keyframes slice-down{from{clip-path:polygon(28% 0,29% 0,29% 0,28% 0)}to{clip-path:polygon(28% 0,29% 0,1% 100%,0 100%)}}
+@media (max-width:900px){
+  .cut-edge{animation-name:slice-across}
+}
+@keyframes slice-across{
+  from{clip-path:polygon(0 calc(100% - 4px),0 calc(100% - 4px),0 100%,0 100%)}
+  to{clip-path:polygon(0 calc(100% - 4px),100% calc(80% - 4px),100% 80%,0 100%)}
+}
+
+/* ---------- 2. cards arrive one after another, 4. photos uncover on a slant ---------- */
+[data-fx="rise"][data-state="wait"],[data-fx="wipe"][data-state="wait"]{opacity:0}
+[data-fx="rise"][data-state="in"]{animation:rise .7s cubic-bezier(.2,.7,.2,1) var(--delay,0ms) backwards}
+[data-fx="wipe"][data-state="in"]{animation:wipe 1s cubic-bezier(.6,0,.2,1) var(--delay,0ms) backwards}
+@keyframes wipe{
+  from{clip-path:polygon(-30% 0,0 0,-30% 100%,-30% 100%)}
+  to{clip-path:polygon(-30% 0,132% 0,102% 100%,-30% 100%)}
+}
+
+/* ---------- 3. stitching under headings ---------- */
+main h2:not(.prose h2)::after{content:"";display:block;width:92px;height:3px;margin-top:14px;border-radius:2px;background:repeating-linear-gradient(90deg,var(--tan) 0 10px,transparent 10px 16px)}
+.page-cta h2::after{margin-left:auto;margin-right:auto}
+[data-fx="stitch"][data-state="wait"]::after{clip-path:inset(0 100% 0 0)}
+[data-fx="stitch"][data-state="in"]::after{animation:sew 1s steps(6,end) calc(var(--delay,0ms) + .25s) backwards}
+@keyframes sew{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+
+/* ---------- 5. how to order path ---------- */
+.steps li{position:relative;--seg:1}
+.steps li>span{position:relative;z-index:1;transition:background .3s,color .3s,transform .35s cubic-bezier(.3,1.8,.5,1)}
+.steps li[data-lit="false"]>span{background:var(--sand);color:var(--brown);transform:scale(.88)}
+.steps li:not(:last-child)::before,.steps li:not(:last-child)::after{content:"";position:absolute;left:52px;right:-16px;top:21px;height:2px;background:repeating-linear-gradient(90deg,var(--tan) 0 9px,transparent 9px 15px)}
+.steps li:not(:last-child)::before{opacity:.28}
+.steps li:not(:last-child)::after{clip-path:inset(0 calc((1 - var(--seg)) * 100%) 0 0)}
+@media (min-width:981px){
+  .steps li{flex-direction:column}
+}
+@media (max-width:980px){
+  .steps.steps-4{grid-template-columns:1fr}
+  .steps li:not(:last-child)::before,.steps li:not(:last-child)::after{left:21px;right:auto;top:52px;bottom:-16px;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--tan) 0 9px,transparent 9px 15px)}
+  .steps li:not(:last-child)::after{clip-path:inset(0 0 calc((1 - var(--seg)) * 100%) 0)}
+}
+
+/* ---------- 6. added to the quote list ---------- */
+.tick{width:14px;height:14px;margin-right:6px;vertical-align:-2px}
+.tick path{stroke-dasharray:24;stroke-dashoffset:0}
+.just-added{animation:pop .45s cubic-bezier(.3,1.8,.5,1)}
+.just-added .tick path{animation:draw .45s ease .1s backwards}
+@keyframes pop{from{transform:scale(.9)}to{transform:none}}
+@keyframes draw{from{stroke-dashoffset:24}to{stroke-dashoffset:0}}
+.list-float{animation:rise .4s cubic-bezier(.3,1.6,.5,1) backwards}
+.list-float span{animation:bump .5s cubic-bezier(.3,2,.5,1)}
+@keyframes bump{from{transform:scale(1.7)}to{transform:none}}
+
+/* ---------- 7. stitched card edge ---------- */
+.card{position:relative}
+.card::after{content:"";position:absolute;inset:8px;z-index:2;border:2px dashed var(--tan);border-radius:14px;pointer-events:none;opacity:0;transform:scale(1.035);transition:opacity .25s,transform .35s cubic-bezier(.2,.7,.2,1)}
+.card:focus-within::after{opacity:1;transform:none}
+@media (hover:hover){.card:hover::after{opacity:1;transform:none}}
+
+/* ---------- 8. gallery viewer ---------- */
+.lightbox[open]::backdrop{animation:fade .35s ease}
+.lightbox[open] .lb-close,.lightbox[open] .lb-nav,.lightbox[open] figcaption,.lightbox[open] .lb-actions{animation:fade .35s ease .2s backwards}
+
+/* ---------- 9. soft page changes ---------- */
+.page-in{animation:fade .45s ease backwards}
+
+/* ---------- 10. phone menu ---------- */
+@media (max-width:900px){
+  .nav-links.open{animation:rise .3s ease backwards}
+  .nav-links.open a{animation:slide-in .35s cubic-bezier(.2,.7,.2,1) backwards}
+  .nav-links.open a:nth-child(1){animation-delay:.05s}
+  .nav-links.open a:nth-child(2){animation-delay:.09s}
+  .nav-links.open a:nth-child(3){animation-delay:.13s}
+  .nav-links.open a:nth-child(4){animation-delay:.17s}
+  .nav-links.open a:nth-child(5){animation-delay:.21s}
+  .nav-links.open a:nth-child(6){animation-delay:.25s}
+  .nav-links.open a:nth-child(7){animation-delay:.29s}
+}
+@keyframes slide-in{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}
+
+@media print{[data-state]{opacity:1!important;animation:none!important}[data-state]::after{clip-path:none!important}}

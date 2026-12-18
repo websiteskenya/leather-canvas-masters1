@@ -525,6 +525,7 @@ button.btn-line.is-on{background:var(--gold);color:var(--ink)}
 }
 
 /* ---------- navbar: logo and a dark capsule of links ---------- */
+.nav,.hero-cut{font-family:var(--font-mulish),var(--sans)}
 .nav{position:relative;z-index:30;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
 .brand img{height:80px;width:auto}
 .nav-links{display:flex;flex-wrap:wrap;gap:4px;align-items:center;background:rgba(43,29,20,.92);border:1px solid #4A3524;border-radius:999px;padding:6px 8px;font-size:14px;font-weight:600;color:var(--cream)}
@@ -543,13 +544,13 @@ button.btn-line.is-on{background:var(--gold);color:var(--ink)}
 .hero-cut .nav-slot{position:relative;z-index:30}
 .hero-cut .nav:not(.is-stuck){padding:22px var(--cut-x)}
 .cut-body{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:24px;width:max(430px,44%);padding:12px 0 48px var(--cut-x)}
-.hero.hero-cut h1{font-weight:500;font-size:clamp(42px,5.4vw,72px);line-height:1.08}
+.hero.hero-cut h1{font-family:var(--font-marcellus),var(--serif);font-weight:400;text-wrap:balance;font-size:clamp(42px,5.4vw,72px);line-height:1.08}
 .hero-cut h1 span{display:block;color:#E3B57C}
 .hero-cut .lead{max-width:420px}
 .hero-cut .actions .btn{border-radius:0 24px 0 24px}
 .hero-cut .btn-tan{background:var(--gold)}
 .cut-facts{display:flex;gap:28px;border-top:1px solid #5A4534;padding-top:18px;font-size:12px;color:#CDB99B}
-.cut-facts b{display:block;font-family:var(--serif);font-weight:500;font-size:24px;color:var(--cream);white-space:nowrap}
+.cut-facts b{display:block;font-family:var(--font-marcellus),var(--serif);font-weight:400;font-size:24px;color:var(--cream);white-space:nowrap}
 
 @media (max-width:1180px){
   .nav-links{font-size:13px}

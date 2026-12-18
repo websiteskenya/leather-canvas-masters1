@@ -26,6 +26,21 @@ const inter = localFont({
   display: "swap",
 });
 
+// Used by the home hero and the navbar.
+const marcellus = localFont({
+  src: "./fonts/marcellus-latin.woff2",
+  weight: "400",
+  variable: "--font-marcellus",
+  display: "swap",
+  adjustFontFallback: "Times New Roman",
+});
+const mulish = localFont({
+  src: "./fonts/mulish-latin.woff2",
+  weight: "400 800",
+  variable: "--font-mulish",
+  display: "swap",
+});
+
 const description =
   "Handmade director's chairs, safari vehicle seat covers, travel bags, leather duffels, tents, tarpaulins and camping gear from Santak Estate, off Ngong Road, Nairobi. Since 2015. Get a quote on WhatsApp.";
 
@@ -45,7 +60,7 @@ export const viewport: Viewport = { themeColor: "#2B1D14" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${fraunces.variable} ${inter.variable}`}>
+    <html lang="en" className={`${fraunces.variable} ${inter.variable} ${marcellus.variable} ${mulish.variable}`}>
       <body>
         <a className="skip" href="#main">Skip to content</a>
         <main id="main">{children}</main>

@@ -544,8 +544,8 @@ button.btn-line.is-on{background:var(--gold);color:var(--ink)}
 .hero-cut .nav-slot{position:relative;z-index:30}
 .hero-cut .nav:not(.is-stuck){padding:22px var(--cut-x)}
 .cut-body{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:24px;width:max(430px,44%);padding:12px 0 48px var(--cut-x)}
-.hero.hero-cut h1{font-family:var(--font-marcellus),var(--serif);font-weight:400;text-wrap:balance;font-size:clamp(42px,5.4vw,72px);line-height:1.08}
-.hero-cut h1 span{display:block;color:#E3B57C}
+.hero.hero-cut h1{font-family:var(--font-marcellus),var(--serif);font-weight:400;text-wrap:balance;font-size:clamp(32px,min(3.5vw,5.8vh),50px);line-height:1.14}
+.hero-cut h1 span{display:block;color:#E3B57C;margin-top:.3em}
 .hero-cut .lead{max-width:420px}
 .hero-cut .actions .btn{border-radius:0 24px 0 24px}
 .hero-cut .btn-tan{background:var(--gold)}
@@ -579,7 +579,7 @@ button.btn-line.is-on{background:var(--gold);color:var(--ink)}
 }
 @media (max-width:560px){
   .hero.hero-cut{--shot:clamp(280px,44vh,440px)}
-  .hero.hero-cut h1{font-size:40px}
+  .hero.hero-cut h1{font-size:30px}
   .cut-body{gap:16px;padding:calc(var(--shot) - 100px) 22px 30px}
   .cut-facts{width:100%;justify-content:space-between;gap:10px}
   .cut-facts b{font-size:19px}

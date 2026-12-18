@@ -18,10 +18,11 @@ export function Hero() {
       <Header />
       <div className="cut-body">
         <h1>
-          Sit down in the wild. <span>Stay a while.</span>
+          Leather and canvas goods, made by hand in Nairobi. <span>We make tents, chairs, seat covers and bags.</span>
         </h1>
         <p className="lead">
-          Director&apos;s chairs in canvas and cowhide, with tents and camp gear to match, made by hand in Nairobi.
+          Handmade in leather and canvas at our Nairobi workshop, in the size and colour you need. Tell us what you
+          need on WhatsApp.
         </p>
         <div className="actions">
           <a className="btn btn-tan btn-lg" href={waLink(hello("I would like a quote please."))} target="_blank" rel="noopener">

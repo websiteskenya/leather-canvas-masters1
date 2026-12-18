@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { PHONES } from "@/lib/wa";
 import { CategoryLink } from "./CategoryLink";
 
@@ -18,6 +19,14 @@ export function Footer() {
             <li><CategoryLink cat="seat-covers">Vehicle Seat Covers</CategoryLink></li>
             <li><CategoryLink cat="canvas-bags">Canvas Travel Bags</CategoryLink></li>
             <li><CategoryLink cat="leather-bags">Leather Duffels</CategoryLink></li>
+          </ul>
+        </div>
+        <div>
+          <h4>PAGES</h4>
+          <ul>
+            <li><Link href="/how-to-order">How to Order</Link></li>
+            <li><Link href="/about">About Us</Link></li>
+            <li><Link href="/contact">Contact</Link></li>
           </ul>
         </div>
         <div>

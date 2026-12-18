@@ -1,15 +1,16 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { hello, waLink } from "@/lib/wa";
 
 const LINKS = [
-  ["#products", "Products"],
-  ["#gallery", "Gallery"],
-  ["#about", "About"],
-  ["#why", "Why Us"],
-  ["#contact", "Contact"],
+  ["/#products", "Products"],
+  ["/#gallery", "Gallery"],
+  ["/how-to-order", "How to Order"],
+  ["/about", "About"],
+  ["/contact", "Contact"],
 ] as const;
 
 export function Header() {
@@ -23,9 +24,9 @@ export function Header() {
 
   return (
     <header className="nav">
-      <a href="#top" className="brand" aria-label="Leather & Canvas Masters, established 2015, home">
+      <Link href="/" className="brand" aria-label="Leather & Canvas Masters, established 2015, home">
         <Image src="/logo-cream.png" width={640} height={403} alt="Leather & Canvas Masters, est. 2015" priority />
-      </a>
+      </Link>
       <button
         className="nav-toggle"
         type="button"
@@ -40,7 +41,7 @@ export function Header() {
       </button>
       <nav id="site-nav" className={`nav-links${open ? " open" : ""}`} aria-label="Main" onClick={(e) => (e.target as HTMLElement).closest("a") && setOpen(false)}>
         {LINKS.map(([href, label]) => (
-          <a key={href} href={href}>{label}</a>
+          <Link key={href} href={href}>{label}</Link>
         ))}
         <a className="btn btn-tan btn-sm" href={waLink(hello("I would like to ask about your products."))} target="_blank" rel="noopener">
           WhatsApp Us

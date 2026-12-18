@@ -1,23 +1,31 @@
 import { PHONES, hello, waLink } from "@/lib/wa";
+import Link from "next/link";
+import { MAPS_DIRECTIONS, MAPS_VIEW } from "@/lib/site";
 import { QuoteForm } from "./QuoteForm";
 
-export function Contact() {
+export function Contact({ page = false }: { page?: boolean }) {
   return (
     <section id="contact" className="contact">
       <div className="wrap">
-        <div className="section-head">
-          <div>
-            <span className="eyebrow eyebrow-gold">CONTACT</span>
-            <h2>Visit us or ask for a quote</h2>
+        {!page && (
+          <div className="section-head">
+            <div>
+              <span className="eyebrow eyebrow-gold">CONTACT</span>
+              <h2>Visit us or ask for a quote</h2>
+            </div>
+            <Link className="btn btn-line btn-sm" href="/contact">Open the contact page</Link>
           </div>
-        </div>
+        )}
         <div className="contact-grid">
           <div className="contact-info">
             <div className="info-block">
               <h3>Workshop</h3>
               <address>Santak Estate, Off Ngong Road<br />P.O. Box 45627-00100<br />Nairobi, Kenya</address>
-              <a className="text-link" href="https://www.google.com/maps/search/?api=1&query=Santak+Estate+Off+Ngong+Road+Nairobi" target="_blank" rel="noopener">
+              <a className="text-link" href={MAPS_DIRECTIONS} target="_blank" rel="noopener">
                 Get directions →
+              </a>
+              <a className="text-link text-link-2" href={MAPS_VIEW} target="_blank" rel="noopener">
+                Open in Google Maps →
               </a>
             </div>
             <div className="info-block">

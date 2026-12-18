@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { photoByFile } from "@/lib/catalog";
 
 export function About() {
@@ -17,7 +18,10 @@ export function About() {
         <p>
           From a folding director&apos;s chair to a full set of safari van seat covers, each piece is cut, stitched and finished by hand, to the size and colours you ask for.
         </p>
-        <a className="btn btn-line btn-lg" href="#contact">Visit the Workshop</a>
+        <div className="actions">
+          <Link className="btn btn-line btn-lg" href="/contact">Visit the Workshop</Link>
+          <Link className="btn btn-line btn-lg" href="/about">Our story</Link>
+        </div>
       </div>
     </section>
   );
@@ -72,6 +76,7 @@ export function Steps() {
             </li>
           ))}
         </ol>
+        <p className="steps-more"><Link href="/how-to-order" className="text-link-dark">Read the full ordering and measuring guide →</Link></p>
       </div>
     </section>
   );

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { categories, countIn, photoByFile } from "@/lib/catalog";
 import { hello, waLink } from "@/lib/wa";
-import { CategoryLink } from "./CategoryLink";
+import Link from "next/link";
 
 export function Products() {
   return (
@@ -12,9 +12,7 @@ export function Products() {
             <span className="eyebrow">WHAT WE MAKE</span>
             <h2>Explore by Category</h2>
           </div>
-          <a className="btn btn-ink-line btn-sm" href={waLink(hello("please send me your full product list."))} target="_blank" rel="noopener">
-            Ask for the Full List
-          </a>
+          <Link className="btn btn-ink-line btn-sm" href="/products">See all products</Link>
         </div>
 
         <div className="cards">
@@ -23,7 +21,7 @@ export function Products() {
             const n = countIn(c.id);
             return (
               <article className="card" key={c.id}>
-                <CategoryLink cat={c.id} className="card-media" ariaLabel={`See ${c.name} photos`}>
+                <Link href={`/products/${c.id}`} className="card-media" aria-label={`See ${c.name}`}>
                   <Image
                     src={`/photos/${cover.file}.jpg`}
                     width={cover.w}
@@ -32,14 +30,14 @@ export function Products() {
                     sizes="(max-width: 560px) 100vw, (max-width: 980px) 50vw, 400px"
                   />
                   <span className="card-count">{n} {n === 1 ? "photo" : "photos"}</span>
-                </CategoryLink>
+                </Link>
                 <div className="card-body">
                   <h3>{c.name}</h3>
                   <p>{c.blurb}</p>
                   <div className="card-actions">
-                    <CategoryLink cat={c.id} className="card-link">
-                      See photos<span> →</span>
-                    </CategoryLink>
+                    <Link className="card-link" href={`/products/${c.id}`}>
+                      See the range<span> →</span>
+                    </Link>
                     <a className="card-quote" href={waLink(hello(`I would like a quote for ${c.name}.`))} target="_blank" rel="noopener">
                       Get a quote
                     </a>

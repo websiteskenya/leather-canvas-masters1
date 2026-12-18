@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import { PHONES } from "@/lib/wa";
-import { CategoryLink } from "./CategoryLink";
 
 export function Footer() {
   return (
@@ -14,19 +13,23 @@ export function Footer() {
         <div>
           <h4>SHOP</h4>
           <ul>
-            <li><CategoryLink cat="tents">Safari Tents</CategoryLink></li>
-            <li><CategoryLink cat="chairs">Chairs &amp; Cushions</CategoryLink></li>
-            <li><CategoryLink cat="seat-covers">Vehicle Seat Covers</CategoryLink></li>
-            <li><CategoryLink cat="canvas-bags">Canvas Travel Bags</CategoryLink></li>
-            <li><CategoryLink cat="leather-bags">Leather Duffels</CategoryLink></li>
+            <li><Link href="/products/tents">Safari Tents</Link></li>
+            <li><Link href="/products/chairs">Chairs &amp; Cushions</Link></li>
+            <li><Link href="/products/seat-covers">Vehicle Seat Covers</Link></li>
+            <li><Link href="/products/canvas-bags">Canvas Travel Bags</Link></li>
+            <li><Link href="/products/leather-bags">Leather Duffels</Link></li>
           </ul>
         </div>
         <div>
           <h4>PAGES</h4>
           <ul>
+            <li><Link href="/products">All Products</Link></li>
+            <li><Link href="/gallery">Gallery</Link></li>
+            <li><Link href="/safari">Safari &amp; Camps</Link></li>
             <li><Link href="/how-to-order">How to Order</Link></li>
             <li><Link href="/about">About Us</Link></li>
             <li><Link href="/contact">Contact</Link></li>
+            <li><Link href="/privacy">Privacy</Link></li>
           </ul>
         </div>
         <div>

@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Fraunces, Inter } from "next/font/google";
 import "./globals.css";
-import { CatalogProvider } from "@/components/CatalogProvider";
 import { Footer } from "@/components/Footer";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import { SITE_URL } from "@/lib/site";
@@ -42,11 +41,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${fraunces.variable} ${inter.variable}`}>
       <body>
         <a className="skip" href="#main">Skip to content</a>
-        <CatalogProvider>
-          <main id="main">{children}</main>
-          <Footer />
-          <WhatsAppFloat />
-        </CatalogProvider>
+        <main id="main">{children}</main>
+        <Footer />
+        <WhatsAppFloat />
       </body>
     </html>
   );

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { photoByFile } from "@/lib/catalog";
 import { hello, waLink } from "@/lib/wa";
-import { CategoryLink } from "./CategoryLink";
+import Link from "next/link";
 
 export function TentsBand() {
   const a = photoByFile("tent-camp-lawn");
@@ -18,7 +18,7 @@ export function TentsBand() {
           <a className="btn btn-tan btn-lg" href={waLink(hello("I would like a quote for a tent."))} target="_blank" rel="noopener">
             Quote for a Tent
           </a>
-          <CategoryLink cat="tents" className="btn btn-line btn-lg">See Tent Photos</CategoryLink>
+          <Link className="btn btn-line btn-lg" href="/products/tents">See Tents</Link>
         </div>
       </div>
       <div className="tents-media">

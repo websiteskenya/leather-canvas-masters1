@@ -362,3 +362,28 @@ h3{font-weight:600}
   .page-hero-body .actions .btn{width:100%}
   .text-link-2{margin-left:0;display:block}
 }
+
+/* ---------- category, safari and privacy pages ---------- */
+.cat-info{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:start}
+.cat-info h2{margin-bottom:20px}
+.cat-guide{background:var(--cream);border-radius:22px;padding:clamp(22px,3vw,34px)}
+.cat-more{margin-top:6px}
+.safari-text{font-size:17px;line-height:1.7;color:var(--muted);max-width:640px;margin-bottom:28px}
+.page-sec h2+.safari-text{margin-top:-8px}
+.safari-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.safari-card{display:block;position:relative;border-radius:20px;overflow:hidden;background:var(--ink);aspect-ratio:4/3}
+.safari-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.safari-card:hover img{transform:scale(1.04)}
+.safari-card span{position:absolute;left:0;right:0;bottom:0;padding:48px 18px 16px;color:#fff;font-weight:600;background:linear-gradient(transparent,rgba(43,29,20,.85))}
+.safari-links{display:flex;flex-direction:column;gap:10px}
+.prose{max-width:720px}
+.prose h2{font-size:clamp(22px,2.4vw,28px);margin:32px 0 10px}
+.prose h2:first-child{margin-top:0}
+.prose p{line-height:1.75;color:var(--muted);font-size:16px}
+.prose a{color:var(--brown);text-decoration:underline;text-underline-offset:3px}
+.prose-date{margin-top:32px;font-size:14px}
+@media (max-width:980px){
+  .cat-info{grid-template-columns:1fr}
+  .safari-cards{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:560px){.safari-cards{grid-template-columns:1fr}}

@@ -92,7 +92,7 @@ export default function AboutPage() {
             <Image src={`/photos/${c.file}.jpg`} width={c.w} height={c.h} alt={c.alt} sizes="(max-width: 760px) 50vw, 30vw" loading="lazy" />
           </div>
           <p className="about-links">
-            <Link href="/#gallery" className="text-link-dark">See the photo gallery →</Link>
+            <Link href="/gallery" className="text-link-dark">See the photo gallery →</Link>
             <Link href="/how-to-order" className="text-link-dark">How to order →</Link>
           </p>
         </div>

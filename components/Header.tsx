@@ -6,8 +6,9 @@ import { useEffect, useState } from "react";
 import { hello, waLink } from "@/lib/wa";
 
 const LINKS = [
-  ["/#products", "Products"],
-  ["/#gallery", "Gallery"],
+  ["/products", "Products"],
+  ["/gallery", "Gallery"],
+  ["/safari", "Safari & Camps"],
   ["/how-to-order", "How to Order"],
   ["/about", "About"],
   ["/contact", "Contact"],

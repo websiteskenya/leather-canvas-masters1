@@ -46,7 +46,7 @@ export function Header() {
   }, []);
 
   return (
-    <div ref={slot} style={{ minHeight: stuck ? slotHeight : undefined }}>
+    <div ref={slot} className="nav-slot" style={{ minHeight: stuck ? slotHeight : undefined }}>
       <header className={`nav${stuck ? " is-stuck" : ""}`}>
         <Link href="/" className="brand" aria-label="Leather & Canvas Masters, established 2015, home">
           <Image src="/logo-cream.png" width={640} height={403} alt="Leather & Canvas Masters, est. 2015" priority />

@@ -6,6 +6,7 @@ import { ContactChooser } from "@/components/ContactChooser";
 import { Footer } from "@/components/Footer";
 import { ListButton } from "@/components/ListButton";
 import { MobileBar } from "@/components/MobileBar";
+import { DesignerCredit } from "@/components/DesignerCredit";
 import { Motion } from "@/components/Motion";
 import { ScrollTools } from "@/components/ScrollTools";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
@@ -67,6 +68,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a className="skip" href="#main">Skip to content</a>
         <main id="main">{children}</main>
         <Footer />
+        <DesignerCredit />
         <WhatsAppFloat />
         <MobileBar />
         <ScrollTools />
